@@ -1,4 +1,4 @@
-By default Conquer will attempt to use its built in implementations. If you want to write your own, you can either have it be part of Conquer itself (you'll have to open a pull request) or if you're writing for your own factions plugin, you can have the implementation be part of your factions plugin.
+By default Conquer will attempt to use its built in implementations. If you want to write your own, you can either have it be part of Conquer itself (you'll have to open a pull request) or if you have own factions plugin, you can have the implementation be part of your factions plugin.
 
 # Writing an implementation inside of Conquer
 
