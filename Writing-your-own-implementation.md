@@ -40,14 +40,19 @@ public MSPlugin() {
 
 Then you need to implement `boolean canUse()`, return `true` if your factions plugin is running. Be sure to make the check specific enough that it will only be true if your plugin is the one being ran, here are some examples:
 ```java
-/* The one used for FactionsUUID */
+/* The one used for FactionsUUID 
+   I have to look at the size of the authors and make sure the last one is `drtshock` because
+   there are some FactionsUUID forks
+*/
 @Override
 public boolean canUse() {
-    Plugin factionsPlugin = getPlugin("Factions");
-    return factionsPlugin != null &&
-            factionsPlugin.getDescription() != null &&
-            factionsPlugin.getDescription().getAuthors() != null &&
-            factionsPlugin.getDescription().getAuthors().contains("drtshock");
+    Plugin plugin = getPlugin("Factions");
+    return plugin != null &&
+            plugin.getDescription() != null &&
+            plugin.getDescription().getAuthors() != null &&
+            plugin.getDescription().getAuthors().size() == 3 &&
+            plugin.getDescription().getAuthors().get(2).equals("drtshock") &&
+            plugin.getDescription().getWebsite() == null;
 }
 
 /* The one used for Massivecraft Factions */
