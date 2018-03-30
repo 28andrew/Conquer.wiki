@@ -1,4 +1,3 @@
-# Using Conquer as a Skript Addon
 Conquer, while it is also an API, it is also a Skript addon meaning that you can use all of the features its API offers inside a Skript script! 
 
 ## Working with players
