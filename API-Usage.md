@@ -1,4 +1,3 @@
-# API Usage
 Conquer, while it was originally created to be a Skript addon, also has an API that other plugins can use to easily hook into multiple different Factions plugins with the same code.
 
 First make sure to either `depend` or `softdepend` on `Conquer` in your plugin's `plugin.yml`:
